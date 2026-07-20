@@ -1,0 +1,9 @@
+[package]
+name = "lwrap"
+version = "0.1.0"
+edition = "2021"
+authors = ["rhatre-j2dpzxii"]
+description = "Fixed-width text wrapper that preserves words and indentation"
+license = "MIT"
+
+[dependencies]
